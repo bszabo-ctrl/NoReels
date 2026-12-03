@@ -1,0 +1,926 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%lld h %lld min" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld óra %2$lld perc"
+          }
+        }
+      }
+    },
+    "%lld min" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld perc"
+          }
+        }
+      }
+    },
+    "%lld min/day" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld perc/nap"
+          }
+        }
+      }
+    },
+    "%lldm" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lldp"
+          }
+        }
+      }
+    },
+    "5 More Minutes" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Még 5 perc"
+          }
+        }
+      }
+    },
+    "Accounts Center" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fiókközpont"
+          }
+        }
+      }
+    },
+    "Add Instagram account" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Instagram-fiók hozzáadása"
+          }
+        }
+      }
+    },
+    "Add a comment…" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hozzászólás írása…"
+          }
+        }
+      }
+    },
+    "Add account" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fiók hozzáadása"
+          }
+        }
+      }
+    },
+    "Allow access to your photos" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Engedélyezd a fotókhoz való hozzáférést"
+          }
+        }
+      }
+    },
+    "App icon" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alkalmazásikon"
+          }
+        }
+      }
+    },
+    "Archive" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Archívum"
+          }
+        }
+      }
+    },
+    "Back" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vissza"
+          }
+        }
+      }
+    },
+    "Blue" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kék"
+          }
+        }
+      }
+    },
+    "Camera" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kamera"
+          }
+        }
+      }
+    },
+    "Close" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bezárás"
+          }
+        }
+      }
+    },
+    "Color" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Szín"
+          }
+        }
+      }
+    },
+    "Couldn't load" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nem sikerült betölteni"
+          }
+        }
+      }
+    },
+    "Couldn't send the photo to Instagram. Try again." : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nem sikerült átadni a fotót az Instagramnak. Próbáld újra."
+          }
+        }
+      }
+    },
+    "Daily limit" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Napi limit"
+          }
+        }
+      }
+    },
+    "Dark" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sötét"
+          }
+        }
+      }
+    },
+    "Edit profile" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profil szerkesztése"
+          }
+        }
+      }
+    },
+    "Favorites" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kedvencek"
+          }
+        }
+      }
+    },
+    "Following" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Követők"
+          }
+        }
+      }
+    },
+    "For you" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neked"
+          }
+        }
+      }
+    },
+    "Glass" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Üveg"
+          }
+        }
+      }
+    },
+    "Go to Home" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ugrás a Főoldalra"
+          }
+        }
+      }
+    },
+    "Graphite" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grafit"
+          }
+        }
+      }
+    },
+    "Green" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zöld"
+          }
+        }
+      }
+    },
+    "Home" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Főoldal"
+          }
+        }
+      }
+    },
+    "How you use Instagram" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hogyan használod az Instagramot"
+          }
+        }
+      }
+    },
+    "Insights" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elemzések"
+          }
+        }
+      }
+    },
+    "Last 7 days" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elmúlt 7 nap"
+          }
+        }
+      }
+    },
+    "Light" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Világos"
+          }
+        }
+      }
+    },
+    "Log in on the Home tab and your profile will appear here." : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jelentkezz be a Főoldal fülön, utána itt megjelenik a profilod."
+          }
+        }
+      }
+    },
+    "Log out" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kijelentkezés"
+          }
+        }
+      }
+    },
+    "Log out?" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kijelentkezel?"
+          }
+        }
+      }
+    },
+    "Login" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bejelentkezés"
+          }
+        }
+      }
+    },
+    "Manage" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kezelés"
+          }
+        }
+      }
+    },
+    "Messages" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Üzenetek"
+          }
+        }
+      }
+    },
+    "New post" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Új bejegyzés"
+          }
+        }
+      }
+    },
+    "New story" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Új történet"
+          }
+        }
+      }
+    },
+    "Next" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tovább"
+          }
+        }
+      }
+    },
+    "NoReels %@ · Your login is stored only on this phone. The app doesn't collect or send any data." : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NoReels %@ · A bejelentkezésed csak ezen a telefonon tárolódik. Az app nem gyűjt és nem küld el semmilyen adatot."
+          }
+        }
+      }
+    },
+    "NoReels app" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NoReels alkalmazás"
+          }
+        }
+      }
+    },
+    "None" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nincs"
+          }
+        }
+      }
+    },
+    "Not logged in" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nincs bejelentkezve"
+          }
+        }
+      }
+    },
+    "Notifications" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Értesítések"
+          }
+        }
+      }
+    },
+    "OK" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        }
+      }
+    },
+    "Open Messages" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Üzenetek megnyitása"
+          }
+        }
+      }
+    },
+    "Open Settings" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beállítások megnyitása"
+          }
+        }
+      }
+    },
+    "Options" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lehetőségek"
+          }
+        }
+      }
+    },
+    "Orange" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Narancs"
+          }
+        }
+      }
+    },
+    "POST" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "BEJEGYZÉS"
+          }
+        }
+      }
+    },
+    "Password, security, personal details, ad preferences" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jelszó, biztonság, személyes adatok, hirdetési beállítások"
+          }
+        }
+      }
+    },
+    "Pink" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rózsaszín"
+          }
+        }
+      }
+    },
+    "Posts" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bejegyzések"
+          }
+        }
+      }
+    },
+    "Profile" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profil"
+          }
+        }
+      }
+    },
+    "Purple" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lila"
+          }
+        }
+      }
+    },
+    "Recents" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Legutóbbiak"
+          }
+        }
+      }
+    },
+    "Reels" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reels"
+          }
+        }
+      }
+    },
+    "Reposts" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Újraposztok"
+          }
+        }
+      }
+    },
+    "STORY" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TÖRTÉNET"
+          }
+        }
+      }
+    },
+    "Saved" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mentett"
+          }
+        }
+      }
+    },
+    "Search" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keresés"
+          }
+        }
+      }
+    },
+    "Settings and activity" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beállítások és tevékenység"
+          }
+        }
+      }
+    },
+    "Style" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stílus"
+          }
+        }
+      }
+    },
+    "Switch account" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fiókváltás"
+          }
+        }
+      }
+    },
+    "Switched to %@" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Átváltva erre: %@"
+          }
+        }
+      }
+    },
+    "Tagged" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Megjelölve"
+          }
+        }
+      }
+    },
+    "Terracotta" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terrakotta"
+          }
+        }
+      }
+    },
+    "That's it for today" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mára ennyi volt"
+          }
+        }
+      }
+    },
+    "The Light icons also follow the Home Screen's dark, tinted and clear appearance. You can change that by touching and holding the Home Screen, then Edit › Customize." : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A Világos ikonok a Főképernyő sötét, színezett és átlátszó megjelenését is követik. Ezt úgy állíthatod be, hogy hosszan megérinted a Főképernyőt, majd Szerkesztés › Testreszabás."
+          }
+        }
+      }
+    },
+    "The icon couldn't be changed." : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Az ikont nem sikerült módosítani."
+          }
+        }
+      }
+    },
+    "This account's login data will be removed from this phone." : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A fiók bejelentkezési adatai törlődnek erről a telefonról."
+          }
+        }
+      }
+    },
+    "Time management" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Időkezelés"
+          }
+        }
+      }
+    },
+    "Time on the Home, Search and Profile tabs counts toward the limit. Messages don't count." : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A Főoldal, a Keresés és a Profil fülön töltött idő számít bele. Az üzenetekre nem vonatkozik a limit."
+          }
+        }
+      }
+    },
+    "To post, NoReels needs access to your photos. They're only sent to Instagram when you tap Next." : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A közzétételhez a NoReelsnek hozzá kell férnie a fotóidhoz. Csak akkor kerülnek az Instagramra, ha a Tovább gombra koppintasz."
+          }
+        }
+      }
+    },
+    "Today so far" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ma eddig"
+          }
+        }
+      }
+    },
+    "Try Again" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Újra"
+          }
+        }
+      }
+    },
+    "You've reached your daily limit of %lld minutes. Your messages are still available." : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elérted a napi %lld perces limitet. Az üzeneteid továbbra is elérhetők."
+          }
+        }
+      }
+    },
+    "Your account" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fiókod"
+          }
+        }
+      }
+    },
+    "Your insights and tools" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elemzések és eszközök"
+          }
+        }
+      }
+    },
+    "limit" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "limit"
+          }
+        }
+      }
+    },
+    "Comments" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hozzászólások"
+          }
+        }
+      }
+    },
+    "Your feed, without Reels." : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A hírfolyamod, Reels nélkül."
+          }
+        }
+      }
+    },
+    "Signing in…" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bejelentkezés…"
+          }
+        }
+      }
+    },
+    "Log in with Instagram" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bejelentkezés Instagrammal"
+          }
+        }
+      }
+    },
+    "Create new account" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Új fiók létrehozása"
+          }
+        }
+      }
+    },
+    "You sign in on Instagram's own website in a browser window. NoReels never stores your password." : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A bejelentkezés egy böngészőablakban, az Instagram saját oldalán történik. A NoReels nem menti el a jelszavad."
+          }
+        }
+      }
+    },
+    "Done" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kész"
+          }
+        }
+      }
+    },
+    "Reload" : {
+      "localizations" : {
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Újratöltés"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

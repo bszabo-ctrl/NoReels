@@ -1,0 +1,46 @@
+{
+  "name": "NoReels",
+  "identifier": "app.noreels.source",
+  "subtitle": "Your feed, without Reels.",
+  "description": "Unofficial app for browsing Instagram without Reels. Not affiliated with Instagram or Meta.",
+  "iconURL": "https://raw.githubusercontent.com/bszabo-ctrl/NoReels/main/docs/icon.png",
+  "website": "https://github.com/bszabo-ctrl/NoReels",
+  "tintColor": "#3A3A3C",
+  "apps": [
+    {
+      "name": "NoReels",
+      "bundleIdentifier": "app.noreels.ios",
+      "developerName": "NoReels",
+      "subtitle": "Your feed, without Reels.",
+      "localizedDescription": "NoReels shows your Instagram feed, messages, profile and notifications in a native-feeling iOS app, with Reels removed everywhere. You sign in on Instagram's own website; NoReels never stores your password.\n\nUnofficial app, not affiliated with Instagram or Meta. Use it at your own risk.",
+      "iconURL": "https://raw.githubusercontent.com/bszabo-ctrl/NoReels/main/docs/icon.png",
+      "tintColor": "#3A3A3C",
+      "category": "social",
+      "screenshots": [],
+      "version": "1.0",
+      "versionDate": "2026-12-03",
+      "versionDescription": "First release.",
+      "downloadURL": "https://github.com/bszabo-ctrl/NoReels/releases/download/v1.0/NoReels.ipa",
+      "size": 15708540,
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-03",
+          "localizedDescription": "First release.",
+          "downloadURL": "https://github.com/bszabo-ctrl/NoReels/releases/download/v1.0/NoReels.ipa",
+          "size": 15708540,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "To send a photo on Instagram.",
+          "NSPhotoLibraryUsageDescription": "NoReels shows your photos so you can choose one for a new post or story. A photo is only sent to Instagram when you tap Next."
+        }
+      }
+    }
+  ],
+  "news": []
+}

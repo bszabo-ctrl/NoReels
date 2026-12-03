@@ -1,0 +1,38 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSCameraUsageDescription": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NoReels uses the camera so you can take a photo for a new post or story."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A NoReels a kamerát arra használja, hogy fotót készíthess egy új bejegyzéshez vagy történethez."
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryUsageDescription": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NoReels shows your photos so you can choose one for a new post or story. A photo is only sent to Instagram when you tap Next."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A NoReels megmutatja a fotóidat, hogy kiválaszthass egyet egy új bejegyzéshez vagy történethez. Csak akkor kerül az Instagramra, ha a Tovább gombra koppintasz."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
